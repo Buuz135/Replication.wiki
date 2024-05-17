@@ -3,9 +3,10 @@
 As mentioned previously, you will be using json files to add custom values. Be sure to have a program like [Notepad++](https://notepad-plus-plus.org/downloads/) or [VSCode](https://code.visualstudio.com/download) installed for syntax highlighting, and you can use external validation tools (like [this one](https://jsonformatter.curiousconcept.com)\) to check for correct syntax (and set json files to auto-open in whatever program you use).
 
 Before starting, ensure that file extensions are enabled in File Explorer. To do so, open File Explorer, click the "view" tab, then check the box next to "File name extensions"
-[Image of file explorer's view menu]
 
-*Important note: Due to the way the mod works, you will have to copy your `locked` folder and rename the copy to `value` before it can be used as both folders are required for matter calculations.*
+![](https://github.com/Buuz135/Replication/blob/master/wiki_pics/file_extensions.png)
+
+*Important note: Due to the way the mod works, you will have to copy your `locked` folder and rename the copy to `value` before it can be used as both folders are required for matter calculations. This only applies when you zip up the pack to use it in-game. For now, just edit values in the `locked` directory.*
 
 ## Item
 Navigate to the `general` folder and create a new text file named after whatever item you're adding matter to. It's not required to prefix it with `item_`, but you might want to do so just in case.
@@ -36,8 +37,8 @@ Afterwards, open it & copy/paste the following into it:
   "targets": {
     "type": "aequivaleo:item",
     "data": {
-		"item": "thermal:sawdust",
-		"count": 1
+       "item": "thermal:sawdust",
+       "count": 1
     }
   }
 }
@@ -70,8 +71,8 @@ Since 8 Sawdust can be made by Pulverizing any Log, it contains 1 Earth and 1 Or
 The `mode` field tells Replication what to do with these values:
 ```
 * ADDITIVE: Adds a value to an item/tag
-* DISABLED: Removes a value to an item/tag
-* REPLACING: Replaces a value to an item/tag
+* DISABLED: Removes a value from an item/tag
+* REPLACING: Replaces a value for an item/tag
 ```
 
 Note that the value for this field must be in ALL-CAPS, but the `mode` text should be lowercase (as seen in the above example)
@@ -105,7 +106,7 @@ Here is an example of adding matter to tags:
     {
 	  "type": "replication:precious",
 	  "amount": 6
-	}
+    }
   ],
   "mode": "ADDITIVE",
   "targets": {
