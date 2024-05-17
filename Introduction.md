@@ -28,7 +28,8 @@ When adding values, you don't *have* to put them in that order (or the order the
 ***Important Note:*** *The mod will auto-calculate matter values with vanilla recipe handlers (crafting, smelting, etc.), so you only need to add values to basic components that don't have it*
 
 All items will render their matter value in their tooltips when shift is held:
-[Image of a Log with its matter values expanded]
+
+![](https://github.com/Buuz135/Replication/blob/master/wiki_pics/log_matter.png)
 
 It's also worth noting that most values are rather arbitrary, but they should be divisble by 9 if you're adding them to an ingot or something similar (that way the auto-calculator can assign proper values to each item). 36 is the standard value for ingots/gems that Replicatoin itself uses, so you may wish to do the same.
 
@@ -37,13 +38,22 @@ It's also worth noting that most values are rather arbitrary, but they should be
 ## File Structure
 Before adding matter, you must assemble a basic datapack with the following structure:
 
-[image of the main pack folder]
+![](https://github.com/Buuz135/Replication/blob/master/wiki_pics/datapack.png)
+
+It's also good practice to keep these main files in their own folder (especially if you've got multiple datapacks for various mods).
 
 *Note: All folders & file names will be lowercase, and never use capitalization.*
 
 - The `data` folder is where everything will be stored.
 - `pack.mcmeta` is required as it tells Minecraft what version to load this for (and lets you add a description). For 1.20.1, the pack format is 18.
-[code block of pack.mcmeta]
+```json
+{
+    "pack": {
+        "pack_format": 18,
+        "description": "You can add a description if you want!"
+    }
+}
+```
 - `pack.png` is optional, and lets you add an image that will appear in the datapack list of a world.
 
 After doing so, make the following folders inside of the main `data` folder:
@@ -52,7 +62,7 @@ After doing so, make the following folders inside of the main `data` folder:
 
 If you navigate to `general`, your address bar should look like this:
 
-[image of file explorer address bar]
+![](https://github.com/Buuz135/Replication/blob/master/wiki_pics/address_bar.png)
 
 The "general" folder is where we'll store custom matter values. I recommend making a shortcut to this folder in the folder with your modpack development materials (or on your desktop or whatever - it just makes things easier since you won't have to click as much).
 
@@ -69,8 +79,8 @@ You may navigate to Part 2 to find out how to add custom matter values to items 
 
 [[Part 2: Adding Matter|Adding Matter]]
 
+
 If you would like to know how to view item tags and registry names, go to one of these pages:
 
-[[How to view item tags]]
-
+[[How to view item tags]] <br/>
 [[How to get registry names]]
