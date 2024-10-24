@@ -1,14 +1,13 @@
-### Adding Matter Values
-
 As mentioned previously, you will be using json files to add custom values. Be sure to have a program like [Notepad++](https://notepad-plus-plus.org/downloads/) or [VSCode](https://code.visualstudio.com/download) installed for syntax highlighting, and you can use external validation tools (like [this one](https://jsonformatter.curiousconcept.com)\) to check for correct syntax (and set json files to auto-open in whatever program you use).
 
 Before starting, ensure that file extensions are enabled in File Explorer. To do so, open File Explorer, click the "view" tab, then check the box next to "File name extensions"
 
 ![](https://github.com/Buuz135/Replication/blob/master/wiki_pics/file_extensions.png)
 
-*Important note: Due to the way the mod works, you will have to copy your `locked` folder and rename the copy to `value` before it can be used as both folders are required for matter calculations. This only applies when you zip up the pack to use it in-game. For now, just edit values in the `locked` directory.*
+***Important note:** Due to the way the mod works, you will have to copy your `locked` folder and rename the copy to `value` before it can be used as both folders are required for matter calculations. This only applies when you zip up the pack to use it in-game. For now, just edit values in the `locked` directory.*
 
-## Item
+## Basics
+
 Navigate to the `general` folder and create a new text file named after whatever item you're adding matter to. It's not required to prefix it with `item_`, but you might want to do so just in case.
 
 For this example, we'll add matter to Sawdust from the Thermal Series.
@@ -48,8 +47,10 @@ This is a full example for how to add matter to any item in the game.
 
 Now we will break down what each field means:
 
-# Compound field
-The top `compounds` field is an array (denoted by []), which holds multiple values (in this case, the matter types the item will have).
+# Fields
+
+## Compounds
+The top `compounds` field is an array (denoted by `[]`), which holds multiple values (in this case, the matter types the item will have).
 
 Each `type` is followed by the matter and its amount. If we did this instead:
 ```json
@@ -67,7 +68,8 @@ Each matter type uses their [[registry name|How to get registry names]], which w
 Since 8 Sawdust can be made by Pulverizing any Log, it contains 1 Earth and 1 Organic matter (as Logs have 8 of each)
 
 
-# Mode field
+## Mode
+
 The `mode` field tells Replication what to do with these values:
 ```
 * ADDITIVE: Adds a value to an item/tag
@@ -78,7 +80,7 @@ The `mode` field tells Replication what to do with these values:
 Note that the value for this field must be in ALL-CAPS, but the `mode` text should be lowercase (as seen in the above example)
 
 
-# Target parameter
+## Target
 Below that is the `target` parameter, which holds the `type` and `data` fields.
 
 `type` denotes whether or not this file is an item or a tag. It won't require changing unless you copy an item file and change it to a tag, or change an existing item file to use a tag.
@@ -95,7 +97,7 @@ Note that modded items will not work if the mod is not loaded or if an item's re
 
 
 ## Tag
-There are several times when you'd want to add matter by [tag](https://minecraft.wiki/w/Tag) instead of a single item (Replication itself does this for [Cobblestone](https://github.com/Buuz135/Replication/blob/master/src/generated/resources/data/replication/aequivaleo/value/general/minecraft_item_forge_cobblestone.json), [Logs](https://github.com/Buuz135/Replication/blob/master/src/generated/resources/data/replication/aequivaleo/value/general/minecraft_item_minecraft_logs.json), [Music Discs](https://github.com/Buuz135/Replication/blob/master/src/generated/resources/data/replication/aequivaleo/value/general/minecraft_item_minecraft_music_discs.json), etc.)
+There are several times when you'd want to add matter by [tag](https://minecraft.wiki/w/Tag) instead of a single item (Replication itself does this for [Cobblestone](https://github.com/Buuz135/Replication/blob/master/src/generated/resources/data/replication/aequivaleo/value/general/minecraft_item_forge_cobblestone.json), [Logs](https://github.com/Buuz135/Replication/blob/master/src/generated/resources/data/replication/aequivaleo/value/general/minecraft_item_minecraft_logs.json), [Music Discs](https://github.com/Buuz135/Replication/blob/master/src/generated/resources/data/replication/aequivaleo/value/general/minecraft_item_minecraft_music_discs.json), and more)
 
 The file structure for tags is slightly different, but uses the same fields (read the above section to see what each field does).
 
@@ -120,7 +122,7 @@ Here is an example of adding matter to tags:
 }
 ```
 
-This file will add 6 Precious matter to any item with the `ae2:all_certus_quartz` tag - but first, we must whitelist the tag in the mod config.
+This file will add 6 Precious matter to any item with the `ae2:all_certus_quartz` tag - but first, we must whitelist the tag in the mod's config file.
 
 You may have also noticed that the `type` field is now `aequivaleo:tag` instead of `aequivaleo:item`, `item` has been replaced by `tagName`, and `count` has been replaced by `tagType`.
 
@@ -141,7 +143,7 @@ Ensure that the tag is contained within the array (denoted by the []), then save
 You may now zip up the datapack and place it into your Open Loader config or world folder.
 
 
-## Conclusion & Navigation
+# Conclusion & Navigation
 This concludes the guide for adding matter to items & tags.
 
 
