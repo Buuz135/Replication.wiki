@@ -6,7 +6,7 @@
 
 ## Tutorials
 * [[Introduction]]
-* [[Adding Matter]]
+* [[Adding matter values]]
 * [[Adding a datapack to a world]]
 
 ### Extra info
