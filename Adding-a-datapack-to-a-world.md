@@ -1,8 +1,8 @@
 ### Importing your datapack into a world
 
-This guide will use [Open Loader](https://www.curseforge.com/minecraft/mc-mods/open-loader) to do this.
+This guide will use [Open Loader](https://www.curseforge.com/minecraft/mc-mods/open-loader) to import datapacks.
 
-You can do it manually, but it's rather slow and not automated (and therefore unacceptable).
+You can do it manually, but it's rather slow and not automated (and therefore unacceptable). You can also use another mod to auto-import the datapack if you wish to do so.
 
 <br />
 
@@ -38,7 +38,7 @@ If you would like to re-read the intro, you may go here:
 
 If you want to learn how to add custom matter values, head here:
 
-[[Part 2: Adding Matter|Adding Matter]]
+[[Part 2: Adding Matter|Adding matter values]]
 
 If you would like to know how to view item tags and registry names, go to one of these pages:
 
