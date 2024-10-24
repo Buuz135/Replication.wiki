@@ -77,7 +77,7 @@ This concludes the intro. You should know the basics by now, but if not feel fre
 
 You may navigate to Part 2 to find out how to add custom matter values to items & tags:
 
-[[Part 2: Adding Matter|Adding Matter]]
+[[Part 2: Adding Matter|Adding matter values]]
 
 
 If you would like to know how to view item tags and registry names, go to one of these pages:
